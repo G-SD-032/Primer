@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #181b1c;
+    color: gainsboro;
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+    text-align: center;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+    color: whitesmoke;
+}
+
+header,
+nav,
+main,
+footer {
+    padding: 1rem;
+    background-color: #1f2426;
+}
+
+header {
+    padding-top: 2rem;
+    padding-bottom: 1.5rem;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 0.4rem;
+    margin-bottom: 0.5rem;
+}
+
+a {
+    color: mediumturquoise;
+}
+
+nav a {
+    display: inline-block;
+    padding: 0.35rem 0.55rem;
+    border-radius: 0.35rem;
+    background-color: #293437;
+}
+
+a:hover {
+    color: paleturquoise;
+}
+
+a:focus-visible,
+input:focus-visible,
+button:focus-visible {
+    outline: 3px solid mediumturquoise;
+    outline-offset: 3px;
+}
+
+article,
+.planning-tip,
+form {
+    max-width: 52rem;
+    margin: 1rem auto;
+    padding: 1.25rem;
+    border: 2px solid darkslategray;
+    border-radius: 0.75rem;
+    background-color: #282f31;
+}
+
+.planning-tip {
+    border-color: darkolivegreen;
+    background-color: #292c25;
+}
+
+figure {
+    max-width: 52rem;
+    margin: 1.5rem auto;
+}
+
+img {
+    display: inline-block;
+    max-width: 100%;
+    height: auto;
+    width: auto;
+    border: 2px solid darkslategray;
+    border-radius: 0.75rem;
+}
+
+figcaption {
+    margin-top: 0.5rem;
+    color: silver;
+}
+
+input,
+button {
+    display: block;
+    width: 100%;
+    margin-top: 0.75rem;
+    font: inherit;
+}
+
+input {
+    padding: 0.45rem;
+    border: 1px solid lightslategray;
+    border-radius: 0.35rem;
+    background-color: #171c1d;
+    color: gainsboro;
+}
+
+button {
+    padding: 0.45rem 0.75rem;
+    border: 2px solid cadetblue;
+    border-radius: 0.35rem;
+    background-color: #70bdb2;
+    color: black;
+}
+
+footer {
+    border-top: 1px solid darkslategray;
+    color: silver;
+}
