@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: #241f1f;
+    color: #ef45ae;
+}
+
+main {
+    width: min(100% - 2rem, 70rem);
+    margin-inline: auto;
+    padding-block: 2rem;
+}
+
+.container {
+    display: flex;
+    min-height: 30rem;
+    padding: 1rem;
+    border: 2px solid darkslategrey;
+    border-radius: 0.75rem;
+    background-color: #1f2426;
+}
+
+.item {
+    min-height: 5rem;
+    padding: 1rem;
+    border: 2px solid currentColor;
+    border-radius: 0.75rem;
+    background-color: #282f31;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.item-1 {
+    color: mediumturquoise;
+}
+
+.item-2 {
+    color: lightskyblue;
+}
+
+.item-3 {
+    color: khaki;
+}
+
+.item-4 {
+    color: lightsalmon;
+}
+
+.item-5 {
+    color: plum;
+}
+
+.item-6 {
+    color: aquamarine;
+    flex-grow: 1;
+}
+
+.item-7 {
+    color: lightpink;
+}
+
+.item-8 {
+    color: palegreen;
+}
